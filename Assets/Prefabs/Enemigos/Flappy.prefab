@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &928399248440965457
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 918507444714411805, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2021895737271294399, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      propertyPath: m_Name
+      value: Flappy
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2021895737271294399, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 7685576222889439059}
+    - targetCorrespondingSourceObject: {fileID: 2021895737271294399, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -3250029394980216929}
+  m_SourcePrefab: {fileID: 100100000, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+--- !u!1 &1219738033771684078 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2021895737271294399, guid: fb851c3a25a4b89449d7fb086add9f54, type: 3}
+  m_PrefabInstance: {fileID: 928399248440965457}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7685576222889439059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219738033771684078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6fd3147a3f49734ab463577139b0596, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DanoContacto
+  dano: 20
+  morirAlChocar: 1
+--- !u!114 &-3250029394980216929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219738033771684078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a78a4ea2409ef543a757c0abe9973c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovimientoParar
+  velocidad: 2
+  minimoX: 2
+  maximoX: 7
+  minimoY: -3.5
+  maximoY: 3.3

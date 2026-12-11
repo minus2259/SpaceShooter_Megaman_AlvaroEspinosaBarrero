@@ -1,0 +1,1016 @@
+fileFormatVersion: 2
+guid: d6f49e8f43fc0404a97f42c9e6cbfef4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4695022710670892729
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_0
+  - first:
+      213: -216246495172437744
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_1
+  - first:
+      213: -4697519096995532171
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_2
+  - first:
+      213: -1470700916744062596
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_3
+  - first:
+      213: 1616906497627302353
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_4
+  - first:
+      213: -7198310481787449548
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_5
+  - first:
+      213: 9220923805110388161
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_6
+  - first:
+      213: -875299829506499383
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_7
+  - first:
+      213: 6993614643805551697
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_8
+  - first:
+      213: 7325272886469601206
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_9
+  - first:
+      213: -3035857760674508804
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_10
+  - first:
+      213: 596654375119422711
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_11
+  - first:
+      213: 4448256029722836075
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_12
+  - first:
+      213: 1989674029480337447
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_13
+  - first:
+      213: 1149432679774401716
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_14
+  - first:
+      213: 6540348598645974220
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_15
+  - first:
+      213: -4994975217999447097
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_16
+  - first:
+      213: -8409612496091199551
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_17
+  - first:
+      213: 4787155415386837221
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_18
+  - first:
+      213: -7845181935004599815
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_19
+  - first:
+      213: -4251880554881238839
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_20
+  - first:
+      213: -1444968491712491911
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_21
+  - first:
+      213: 132431046184210907
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_22
+  - first:
+      213: -1646152570491881966
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_23
+  - first:
+      213: -7503605594350096190
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_24
+  - first:
+      213: 8537470318372382583
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_25
+  - first:
+      213: -5411828069504210614
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_26
+  - first:
+      213: 49627710850113039
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_27
+  - first:
+      213: -4553182214918491216
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_28
+  - first:
+      213: -2834568540455290908
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_29
+  - first:
+      213: -4804186143761243457
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_30
+  - first:
+      213: -9032932335998032748
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_31
+  - first:
+      213: -3441839904513457533
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_32
+  - first:
+      213: -8108352137559519731
+    second: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be1ee1b742182140800000000000000
+      internalID: 4695022710670892729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_1
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019d25755fcbffcf0800000000000000
+      internalID: -216246495172437744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572b7f1154f0fceb0800000000000000
+      internalID: -4697519096995532171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79f0aeee45079be0800000000000000
+      internalID: -1470700916744062596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_4
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d9a81294e7607610800000000000000
+      internalID: 1616906497627302353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_5
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f861e41c67a1c90800000000000000
+      internalID: -7198310481787449548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_6
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c54c80a85d47ff70800000000000000
+      internalID: 9220923805110388161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_7
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc1e4e417f4ad3f0800000000000000
+      internalID: -875299829506499383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_8
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cfffbf67f4e0160800000000000000
+      internalID: 6993614643805551697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_9
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b722d811e898a560800000000000000
+      internalID: 7325272886469601206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_10
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff026a83777ed5d0800000000000000
+      internalID: -3035857760674508804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_11
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f40da23efdb74800800000000000000
+      internalID: 596654375119422711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c7e998a416bbd30800000000000000
+      internalID: 4448256029722836075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720eef1fcfdbc9b10800000000000000
+      internalID: 1989674029480337447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_14
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4bd2baeea93ff00800000000000000
+      internalID: 1149432679774401716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_15
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc46481f56cf3ca50800000000000000
+      internalID: 6540348598645974220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_16
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb7345f0884eaab0800000000000000
+      internalID: -4994975217999447097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_17
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c74cc7adfd0b4b80800000000000000
+      internalID: -8409612496091199551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_18
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e058b2ac746f6240800000000000000
+      internalID: 4787155415386837221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_19
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f93dbd7890502390800000000000000
+      internalID: -7845181935004599815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_20
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 60
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8b9eaa9294ef4c0800000000000000
+      internalID: -4251880554881238839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_21
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 34
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e48d300d072fbe0800000000000000
+      internalID: -1444968491712491911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_22
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd11b09b55d76d100800000000000000
+      internalID: 132431046184210907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_23
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 42
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2163cb575f0b729e0800000000000000
+      internalID: -1646152570491881966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_24
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0f02eb776ddd790800000000000000
+      internalID: -7503605594350096190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_25
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777e60765003b7670800000000000000
+      internalID: 8537470318372382583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_26
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49a6bb3b0355e4b0800000000000000
+      internalID: -5411828069504210614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_27
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e9c3cd32050b000800000000000000
+      internalID: 49627710850113039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_28
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3382a36e8dfc0c0800000000000000
+      internalID: -4553182214918491216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_29
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e73aae3ee699a8d0800000000000000
+      internalID: -2834568540455290908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_30
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2e14ae72a145db0800000000000000
+      internalID: -4804186143761243457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_31
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494a2b026e394a280800000000000000
+      internalID: -9032932335998032748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_32
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38206bda7d02c30d0800000000000000
+      internalID: -3441839904513457533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_33
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 8
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e4cf6d0b8597f80800000000000000
+      internalID: -8108352137559519731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_0: 4695022710670892729
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_1: -216246495172437744
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_10: -3035857760674508804
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_11: 596654375119422711
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_12: 4448256029722836075
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_13: 1989674029480337447
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_14: 1149432679774401716
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_15: 6540348598645974220
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_16: -4994975217999447097
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_17: -8409612496091199551
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_18: 4787155415386837221
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_19: -7845181935004599815
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_2: -4697519096995532171
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_20: -4251880554881238839
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_21: -1444968491712491911
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_22: 132431046184210907
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_23: -1646152570491881966
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_24: -7503605594350096190
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_25: 8537470318372382583
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_26: -5411828069504210614
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_27: 49627710850113039
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_28: -4553182214918491216
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_29: -2834568540455290908
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_3: -1470700916744062596
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_30: -4804186143761243457
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_31: -9032932335998032748
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_32: -3441839904513457533
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_33: -8108352137559519731
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_4: 1616906497627302353
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_5: -7198310481787449548
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_6: 9220923805110388161
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_7: -875299829506499383
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_8: 6993614643805551697
+      Game Boy Advance - Mega Man Battle Network 5 - Locations - Netbattle Stages_9: 7325272886469601206
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
